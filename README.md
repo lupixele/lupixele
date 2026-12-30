@@ -18,27 +18,20 @@ Most of what's here (outside of hackathons) came from personal need or curiosity
 
 ### Stack
 
-**Core / Comfortable**
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,git,linux&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,git,linux&theme=light">
-  <img alt="Core stack: Python, C, C++, JavaScript, HTML, CSS, Git, Linux" src="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,git,linux&theme=dark" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,nodejs,react,fastapi,sqlite,supabase,firebase,postgres,java,git,linux&theme=dark&perline=16">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,nodejs,react,fastapi,sqlite,supabase,firebase,postgres,java,git,linux&theme=light&perline=16">
+  <img alt="Stack: Python, C, C++, JavaScript, HTML, CSS, Node.js, React, FastAPI, SQLite, Supabase, Firebase, PostgreSQL, Java, Git, Linux" src="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,nodejs,react,fastapi,sqlite,supabase,firebase,postgres,java,git,linux&theme=dark&perline=16" height="32">
 </picture>
-
-<sub>Python <em>(strongest)</em> · C · C++ · JavaScript · HTML/CSS · Git · Linux · + Windows troubleshooting</sub>
 
 <br><br>
 
-**Project-level / Fundamentals**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,fastapi,sqlite,supabase,firebase,react,postgres,java&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,fastapi,sqlite,supabase,firebase,react,postgres,java&theme=light">
-  <img alt="Project-level stack: Node.js, FastAPI, SQLite, Supabase, Firebase, React, PostgreSQL, Java" src="https://skillicons.dev/icons?i=nodejs,fastapi,sqlite,supabase,firebase,react,postgres,java&theme=dark" height="40">
-</picture>
-
-<sub>Node.js · FastAPI · SQLite · Supabase · Firebase · React <em>(agentic workflows)</em> · PostgreSQL &amp; Java <em>(fundamentals)</em> · also NumPy, Pandas, Matplotlib, Oracle DB</sub>
+| Depth | Tools |
+| :--- | :--- |
+| **Comfortable** | Python *(strongest)* · C · C++ · Git · Linux |
+| **Practical / project-level** | JavaScript · HTML/CSS · Node.js · FastAPI · SQLite · Supabase · Firebase · NumPy · Pandas · Matplotlib · Windows troubleshooting |
+| **Fundamentals** | Java · PostgreSQL · Oracle DB |
+| **Via AI / agentic workflows** | React |
 
 <br>
 
