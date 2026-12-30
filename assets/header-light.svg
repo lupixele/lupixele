@@ -53,7 +53,7 @@
     <!-- Hero -->
     <text x="32" y="114" fill="#09090b" font-size="36" font-weight="600" letter-spacing="-0.025em" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">Ratan Teja Gurala<tspan class="cur" fill="#52525b" font-weight="300" dx="4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">_</tspan></text>
 
-    <text x="32" y="148" fill="#52525b" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">linux-on-android · windows/display tooling · browser extensions · mcp · python / c / c++</text>
+    <text x="32" y="148" fill="#52525b" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">learning by building things i actually need</text>
 
     <!-- Bottom hairline sweep -->
     <line x1="0" y1="191" x2="880" y2="191" stroke="#e4e4e7" stroke-width="1"/>
